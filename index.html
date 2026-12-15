@@ -1,620 +1,414 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>SentinelPath | Navigate Safely. Arrive Confidently.</title>
-
-    <meta
-        name="description"
-        content="SentinelPath is an AI-powered personal safety navigation concept designed to help people navigate with greater confidence."
-    >
-
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SentinelPath — Navigate Smarter. Travel Safer.</title>
+<meta name="description" content="SentinelPath is an AI-powered personal safety navigation product. Guardian Route™, Safety Score, Community Pulse and SafeCheck help people choose routes with safety in view — not just speed.">
+<meta name="theme-color" content="#06121f">
+<link rel="icon" type="image/png" href="Assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
-
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 
-    <!-- Navigation -->
-    <header class="navbar">
-        <div class="container nav-container">
+<header class="site-nav" id="top">
+  <div class="container nav-inner">
+    <a class="brand" href="#top" aria-label="SentinelPath home">
+      <span class="brand-mark"><img src="Assets/logo.png" alt="" width="40" height="40"></span>
+      <span class="brand-name">Sentinel<span>Path</span></span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#features">Features</a>
+      <a href="#how-it-works">How It Works</a>
+      <a href="#demo">Live Demo</a>
+      <a href="#partners">Partners</a>
+      <a href="#roadmap">Roadmap</a>
+    </nav>
+    <a class="btn btn-gold btn-nav" href="#partners">Partner With Us</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile" hidden>
+    <a href="#features">Features</a>
+    <a href="#how-it-works">How It Works</a>
+    <a href="#demo">Live Demo</a>
+    <a href="#partners">Partners</a>
+    <a href="#roadmap">Roadmap</a>
+    <a href="#partners" class="mobile-cta">Partner With Us</a>
+  </nav>
+</header>
 
-            <a href="#home" class="brand">
-    <img src="assets/logo.png" alt="SentinelPath logo" class="brand-logo">
+<main id="main">
 
-    <span class="brand-name">
-        Sentinel<span>Path</span>
-    </span>
-</a>
-
-            <nav>
-                <a href="#features">Features</a>
-                <a href="#how-it-works">How It Works</a>
-                <a href="#roadmap">Roadmap</a>
-                <a href="#about">About</a>
-            </nav>
-
-            <a href="#demo" class="nav-button">
-                Explore SentinelPath
-            </a>
-
+  <!-- ============ HERO ============ -->
+  <section class="hero" aria-labelledby="hero-heading">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="container hero-grid">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>AI-Powered Personal Safety Navigation</p>
+        <h1 id="hero-heading">Navigate smarter.<br><span class="grad-text">Travel safer.</span></h1>
+        <p class="hero-sub">Most maps optimize for speed. SentinelPath optimizes for <strong>you</strong> — weighing lighting, foot traffic, community signals and time of day so every route comes with a clear Safety Score and a calmer way home.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="#demo">Try the Live Demo</a>
+          <a class="btn btn-ghost" href="#partners">Partner With Us</a>
         </div>
-    </header>
+        <ul class="trust-row" aria-label="Product principles">
+          <li>Guardian Route™ intelligence</li>
+          <li>Privacy by design</li>
+          <li>Built for night-shift &amp; student life</li>
+        </ul>
+      </div>
 
-
-    <main>
-
-        <!-- Hero -->
-        <section id="home" class="hero">
-
-            <div class="container hero-grid">
-
-                <div class="hero-content">
-
-                    <div class="eyebrow">
-                        AI-POWERED PERSONAL SAFETY NAVIGATION
-                    </div>
-
-                    <h1>
-                        Navigate Smarter.
-                        <span>Travel Safer.</span>
-                    </h1>
-
-                    <p class="hero-text">
-                        SentinelPath combines AI-powered safety intelligence,
-                        route analysis, and community insights to help you
-                        make more informed decisions about your journey.
-                    </p>
-
-                    <div class="hero-buttons">
-
-                        <a href="#demo" class="button primary">
-                            Explore the Demo
-                        </a>
-
-                        <a href="#how-it-works" class="button secondary">
-                            See How It Works
-                        </a>
-
-                    </div>
-
-                    <div class="hero-trust">
-                        <span>AI-Powered</span>
-                        <span>•</span>
-                        <span>Safety-Focused</span>
-                        <span>•</span>
-                        <span>Human-Centered</span>
-                    </div>
-
-                </div>
-
-
-                <!-- Product Preview -->
-                <div class="hero-visual">
-<img
-    src="assets/student.png"
-    alt="SentinelPath user"
-    class="student-image"
->
-                    <div class="phone">
-
-                        <div class="phone-top"></div>
-
-                        <div class="phone-screen">
-
-                            <div class="app-header">
-                                <strong>
-                                    Sentinel<span>Path</span>
-                                </strong>
-                                <span>☰</span>
-                            </div>
-
-                            <div class="search-box">
-                                Where do you want to go?
-                            </div>
-
-                            <div class="safety-card">
-
-                                <div>
-                                    <small>Safety Score</small>
-                                    <strong>87</strong>
-                                </div>
-
-                                <div class="score-label">
-                                    LOW RISK
-                                </div>
-
-                            </div>
-
-                            <div class="route-card">
-
-                                <small>
-                                    Guardian Route™
-                                </small>
-
-                                <h3>
-                                    Safer Route Recommended
-                                </h3>
-
-                                <div class="route-line">
-                                    <span></span>
-                                </div>
-
-                                <p>
-                                    Well-lit • Lower risk • Community verified
-                                </p>
-
-                            </div>
-
-                            <button class="phone-button">
-                                Start Safe Navigation
-                            </button>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
+      <div class="hero-visual reveal" aria-label="SentinelPath app preview">
+        <div class="phone" role="img" aria-label="SentinelPath app showing a Safety Score of 87 and a recommended Guardian Route">
+          <div class="phone-notch" aria-hidden="true"></div>
+          <div class="phone-screen">
+            <div class="app-head">
+              <span class="app-logo"><img src="Assets/logo.png" alt="" width="26" height="26"></span>
+              <span class="app-title">Sentinel<em>Path</em></span>
+              <span class="app-live"><span class="live-dot" aria-hidden="true"></span>SafeCheck on</span>
             </div>
-
-        </section>
-
-
-        <!-- Features -->
-        <section id="features" class="section">
-
-            <div class="container">
-
-                <div class="section-heading">
-
-                    <div class="eyebrow">
-                        CORE CAPABILITIES
-                    </div>
-
-                    <h2>
-                        Safety intelligence built into the journey.
-                    </h2>
-
-                    <p>
-                        SentinelPath is designed to bring safety considerations
-                        into everyday navigation.
-                    </p>
-
-                </div>
-
-
-                <div class="feature-grid">
-
-                    <article class="feature-card">
-
-                        <div class="icon">
-                            🛡
-                        </div>
-
-                        <h3>
-                            Guardian Route™
-                        </h3>
-
-                        <p>
-                            AI evaluates available safety signals to help
-                            identify a safer route option.
-                        </p>
-
-                    </article>
-
-
-                    <article class="feature-card">
-
-                        <div class="icon">
-                            📍
-                        </div>
-
-                        <h3>
-                            Safety Score
-                        </h3>
-
-                        <p>
-                            A simple score helps users understand relative
-                            safety conditions along a route.
-                        </p>
-
-                    </article>
-
-
-                    <article class="feature-card">
-
-                        <div class="icon">
-                            🤝
-                        </div>
-
-                        <h3>
-                            Community Pulse
-                        </h3>
-
-                        <p>
-                            Community reports provide additional context
-                            about conditions users may encounter.
-                        </p>
-
-                    </article>
-
-
-                    <article class="feature-card">
-
-                        <div class="icon">
-                            📲
-                        </div>
-
-                        <h3>
-                            SafeCheck
-                        </h3>
-
-                        <p>
-                            Keep trusted contacts informed during a journey
-                            and confirm safe arrival.
-                        </p>
-
-                    </article>
-
-                </div>
-
+            <div class="app-search">Where do you want to go?</div>
+            <div class="app-map" aria-hidden="true">
+              <svg viewBox="0 0 300 190" preserveAspectRatio="none" focusable="false">
+                <defs>
+                  <linearGradient id="routeGrad" x1="0" y1="1" x2="1" y2="0">
+                    <stop offset="0" stop-color="#2dd4bf"/><stop offset="1" stop-color="#f2c14e"/>
+                  </linearGradient>
+                </defs>
+                <g stroke="#173a52" stroke-width="7" stroke-linecap="round">
+                  <path d="M-10 40 H310"/><path d="M-10 95 H310"/><path d="M-10 150 H310"/>
+                  <path d="M55 -10 V200"/><path d="M130 -10 V200"/><path d="M210 -10 V200"/><path d="M270 -10 V200"/>
+                </g>
+                <path d="M42 162 C 90 150, 84 104, 132 96 S 218 66, 252 34" fill="none" stroke="#0b2a3f" stroke-width="11" stroke-linecap="round"/>
+                <path class="route-line" d="M42 162 C 90 150, 84 104, 132 96 S 218 66, 252 34" fill="none" stroke="url(#routeGrad)" stroke-width="5" stroke-linecap="round"/>
+                <circle cx="42" cy="162" r="8" fill="#2dd4bf"/><circle cx="42" cy="162" r="15" fill="none" stroke="#2dd4bf" stroke-opacity=".45" stroke-width="2"/>
+                <g transform="translate(252 34)"><path d="M0 12 C -11 0 -11 -14 0 -14 C 11 -14 11 0 0 12Z" fill="#f2c14e"/><circle r="4.5" cy="-6" fill="#06121f"/></g>
+                <circle cx="132" cy="96" r="5" fill="#e8f6f3"/><circle cx="196" cy="74" r="5" fill="#e8f6f3"/>
+              </svg>
+              <span class="map-chip chip-a">Well-lit corridor</span>
+              <span class="map-chip chip-b">Community Pulse · calm</span>
             </div>
-
-        </section>
-
-
-        <!-- How It Works -->
-        <section id="how-it-works" class="section light-section">
-
-            <div class="container">
-
-                <div class="section-heading">
-
-                    <div class="eyebrow">
-                        HOW IT WORKS
-                    </div>
-
-                    <h2>
-                        From destination to safer decision.
-                    </h2>
-
-                </div>
-
-
-                <div class="steps">
-
-                    <div class="step">
-
-                        <div class="step-number">
-                            01
-                        </div>
-
-                        <h3>
-                            Choose a destination
-                        </h3>
-
-                        <p>
-                            Enter your destination just as you would
-                            in a traditional navigation app.
-                        </p>
-
-                    </div>
-
-
-                    <div class="step">
-
-                        <div class="step-number">
-                            02
-                        </div>
-
-                        <h3>
-                            SentinelPath analyzes
-                        </h3>
-
-                        <p>
-                            AI evaluates available route and safety
-                            information to identify meaningful differences.
-                        </p>
-
-                    </div>
-
-
-                    <div class="step">
-
-                        <div class="step-number">
-                            03
-                        </div>
-
-                        <h3>
-                            Navigate with confidence
-                        </h3>
-
-                        <p>
-                            Receive route guidance, safety insights,
-                            and relevant updates along the way.
-                        </p>
-
-                    </div>
-
-                </div>
-
+            <div class="app-score-card">
+              <div class="score-ring" aria-hidden="true">
+                <svg viewBox="0 0 84 84"><circle class="ring-track" cx="42" cy="42" r="36"/><circle class="ring-value" cx="42" cy="42" r="36"/></svg>
+                <span class="score-num">87</span>
+              </div>
+              <div class="score-meta">
+                <p class="score-label">Safety Score</p>
+                <p class="score-band">Low risk · Guardian Route™</p>
+                <p class="score-detail">+4 min vs. fastest · lit, populated streets</p>
+              </div>
             </div>
-
-        </section>
-
-
-        <!-- Demo -->
-        <section id="demo" class="demo-section">
-
-            <div class="container demo-card">
-
-                <div>
-
-                    <div class="eyebrow">
-                        PRODUCT CONCEPT
-                    </div>
-
-                    <h2>
-                        The fastest route isn't always
-                        the safest route.
-                    </h2>
-
-                    <p>
-                        SentinelPath is designed to help users understand
-                        the tradeoff between speed and safety before
-                        beginning a journey.
-                    </p>
-
-                </div>
-
-                <div class="demo-score">
-
-                    <span>Example Safety Score</span>
-
-                    <strong>
-                        87
-                    </strong>
-
-                    <small>
-                        / 100
-                    </small>
-
-                    <div class="score-bar">
-                        <div></div>
-                    </div>
-
-                    <span class="safe-label">
-                        Safer Route
-                    </span>
-
-                </div>
-
+            <div class="app-route-card">
+              <div>
+                <p class="route-title">Guardian Route™ recommended</p>
+                <p class="route-sub">Main St corridor · SafeCheck shares ETA with your circle</p>
+              </div>
+              <span class="route-badge">Start</span>
             </div>
-
-        </section>
-
-
-        <!-- Roadmap -->
-        <section id="roadmap" class="section">
-
-            <div class="container">
-
-                <div class="section-heading">
-
-                    <div class="eyebrow">
-                        AI PRODUCT ROADMAP
-                    </div>
-
-                    <h2>
-                        Building the future of safer navigation.
-                    </h2>
-
-                </div>
-
-
-                <div class="roadmap-grid">
-
-                    <div class="roadmap-card">
-
-                        <span>
-                            PHASE 01
-                        </span>
-
-                        <h3>
-                            MVP Launch
-                        </h3>
-
-                        <p>
-                            Guardian Route™, Safety Score,
-                            GPS Navigation, User Accounts,
-                            and SafeCheck.
-                        </p>
-
-                    </div>
-
-
-                    <div class="roadmap-card">
-
-                        <span>
-                            PHASE 02
-                        </span>
-
-                        <h3>
-                            AI Enhancement
-                        </h3>
-
-                        <p>
-                            AI Risk Alerts, Community Pulse,
-                            NLP safety reports, and explainable
-                            recommendations.
-                        </p>
-
-                    </div>
-
-
-                    <div class="roadmap-card">
-
-                        <span>
-                            PHASE 03
-                        </span>
-
-                        <h3>
-                            Intelligent Platform
-                        </h3>
-
-                        <p>
-                            Personalized profiles, behavioral
-                            risk modeling, and continuous learning.
-                        </p>
-
-                    </div>
-
-
-                    <div class="roadmap-card">
-
-                        <span>
-                            PHASE 04
-                        </span>
-
-                        <h3>
-                            Smart City Expansion
-                        </h3>
-
-                        <p>
-                            Partnerships with universities,
-                            cities, emergency services, and
-                            public safety organizations.
-                        </p>
-
-                    </div>
-
-                </div>
-
+            <div class="app-tabs" aria-hidden="true">
+              <span class="tab active">Map</span><span class="tab">Alerts</span><span class="tab">Routes</span><span class="tab">Profile</span>
             </div>
-
-        </section>
-
-
-        <!-- About -->
-        <section id="about" class="about-section">
-
-            <div class="container about-grid">
-
-                <div>
-
-                    <div class="eyebrow">
-                        ABOUT SENTINELPATH
-                    </div>
-
-                    <h2>
-                        Technology that helps people feel
-                        more informed, connected, and confident.
-                    </h2>
-
-                </div>
-
-                <div>
-
-                    <p>
-                        SentinelPath is an AI Product Management capstone
-                        exploring how artificial intelligence can be applied
-                        to personal safety navigation.
-                    </p>
-
-                    <p>
-                        The product concept brings together human-centered
-                        design, AI, predictive intelligence, community
-                        insights, and responsible AI principles.
-                    </p>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- Final CTA -->
-        <section class="final-cta">
-
-            <div class="container">
-
-                <div class="eyebrow">
-                    SENTINELPATH
-                </div>
-
-                <h2>
-                    Navigate safely.
-                    <br>
-                    Arrive confidently.
-                </h2>
-
-                <p>
-                    Smarter routes. Safer journeys.
-                </p>
-
-                <a href="#home" class="button primary">
-                    Explore SentinelPath
-                </a>
-
-            </div>
-
-        </section>
-
-    </main>
-
-
-    <!-- Footer -->
-    <footer>
-
-        <div class="container footer-content">
-
-            <div>
-
-                <div class="footer-brand">
-                    Sentinel<span>Path</span>
-                </div>
-
-                <p>
-                    AI-Powered Personal Safety Navigation
-                </p>
-
-            </div>
-
-
-            <div class="footer-links">
-
-                <a href="#features">
-                    Features
-                </a>
-
-                <a href="#how-it-works">
-                    How It Works
-                </a>
-
-                <a href="#roadmap">
-                    Roadmap
-                </a>
-
-                <a href="#about">
-                    About
-                </a>
-
-            </div>
-
+          </div>
         </div>
-
-
-        <div class="container copyright">
-
-            © 2026 SentinelPath · Concept by Renika Blaton
-
+        <div class="float-card float-a" aria-hidden="true">
+          <strong>SafeCheck</strong><span>Arrival confirmed · 9:42 PM</span>
         </div>
+        <div class="float-card float-b" aria-hidden="true">
+          <strong>Community Pulse</strong><span>Area calm · updated 4 min ago</span>
+        </div>
+      </div>
+    </div>
+  </section>
 
-    </footer>
+  <!-- ============ STATS STRIP ============ -->
+  <section class="stats" aria-label="Product design at a glance">
+    <div class="container stats-grid reveal">
+      <div class="stat"><strong>5</strong><span>safety signals weighed per route</span></div>
+      <div class="stat"><strong>24/7</strong><span>SafeCheck design for every shift &amp; schedule</span></div>
+      <div class="stat"><strong>1</strong><span>clear score — no guesswork at the curb</span></div>
+      <div class="stat"><strong>WCAG</strong><span>conscious, accessible interface design</span></div>
+    </div>
+  </section>
 
+  <!-- ============ FEATURES ============ -->
+  <section class="section" id="features" aria-labelledby="features-heading">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">The Safety Layer</p>
+        <h2 id="features-heading">A calmer way to get <span class="grad-text">from here to home</span></h2>
+        <p>SentinelPath layers safety intelligence on top of everyday navigation — so the route you take is the route you'd choose for someone you love.</p>
+      </div>
+      <div class="features-grid">
+        <article class="feature-card reveal">
+          <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg></div>
+          <h3>Guardian Route™</h3>
+          <p>Routes ranked by safety, not just minutes — favoring lit corridors, populated streets and trusted waypoints, with the trade-off always shown in plain language.</p>
+        </article>
+        <article class="feature-card reveal">
+          <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 14a8 8 0 1 1 16 0"/><path d="M12 14l4-4"/><circle cx="12" cy="14" r="1.4" fill="currentColor"/></svg></div>
+          <h3>Safety Score</h3>
+          <p>One honest 0–100 score per route, built from lighting, foot traffic, time of day and community signals — explained, never a black box.</p>
+        </article>
+        <article class="feature-card reveal">
+          <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l2.5-6 4 12L16 12h5"/></svg></div>
+          <h3>Community Pulse</h3>
+          <p>A living read on how an area feels right now — calm, busy, or best avoided — from aggregated, privacy-respecting community signals.</p>
+        </article>
+        <article class="feature-card reveal">
+          <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6l7-3Z"/><path d="M9 12l2 2 4-4.5"/></svg></div>
+          <h3>SafeCheck</h3>
+          <p>Share your Guardian Route and ETA with your circle. Gentle check-ins along the way, arrival confirmation at the end — reassurance without surveillance.</p>
+        </article>
+        <article class="feature-card reveal">
+          <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M10 2v3M14 2v3M10 19v3M14 19v3M2 10h3M2 14h3M19 10h3M19 14h3"/></svg></div>
+          <h3>AI Safety Intelligence</h3>
+          <p>Models that learn how places change by the hour — a bright campus at noon is a different street at midnight — and adjust guidance accordingly.</p>
+        </article>
+        <article class="feature-card reveal">
+          <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 1 1 8 0v3"/><circle cx="12" cy="15.5" r="1.4" fill="currentColor"/></svg></div>
+          <h3>Privacy by Design</h3>
+          <p>Your location history is yours. SentinelPath is architected around data minimization, on-device processing where possible, and consent you control.</p>
+        </article>
+      </div>
+    </div>
+  </section>
 
+  <!-- ============ HOW IT WORKS + STUDENT ============ -->
+  <section class="section section-alt" id="how-it-works" aria-labelledby="how-heading">
+    <div class="container how-grid">
+      <div class="how-copy reveal">
+        <p class="eyebrow">How It Works</p>
+        <h2 id="how-heading">Four calm steps, <span class="grad-text">every trip</span></h2>
+        <ol class="steps">
+          <li><span class="step-num">1</span><div><h3>Enter your destination</h3><p>SentinelPath reads the moment — time, lighting, weather of the street — before it draws a single line.</p></div></li>
+          <li><span class="step-num">2</span><div><h3>Compare Safety Scores</h3><p>Each route carries a transparent score and the reasons behind it. Fastest is an option; safest is the default.</p></div></li>
+          <li><span class="step-num">3</span><div><h3>Travel with SafeCheck</h3><p>Your circle sees your ETA, not your every move. Check-ins stay gentle; help is one tap away if plans change.</p></div></li>
+          <li><span class="step-num">4</span><div><h3>Arrive, confirmed</h3><p>Arrival closes the loop automatically — and every trip quietly sharpens the intelligence for the next traveler.</p></div></li>
+        </ol>
+      </div>
+      <figure class="how-figure reveal">
+        <img src="Assets/student.png" alt="A student holding her phone showing SentinelPath with a Safety Score of 87 and a safer route recommended" loading="lazy">
+        <figcaption>Designed for the walks that matter most — late classes, night shifts, new cities.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ LIVE DEMO ============ -->
+  <section class="section" id="demo" aria-labelledby="demo-heading">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Interactive Demo</p>
+        <h2 id="demo-heading">Feel the Safety Score <span class="grad-text">think</span></h2>
+        <p>Set the scene. SentinelPath weighs the signals and recommends a Guardian Route™ — this is the same reasoning the product is built on.</p>
+      </div>
+
+      <div class="demo-panel reveal">
+        <form class="demo-controls" id="demoForm" aria-label="Safety Score scenario controls">
+          <div class="control">
+            <label for="timeOfDay">Time of day</label>
+            <select id="timeOfDay" name="timeOfDay">
+              <option value="morning">Morning commute</option>
+              <option value="midday">Midday</option>
+              <option value="evening" selected>Evening</option>
+              <option value="lateNight">Late night</option>
+            </select>
+          </div>
+          <div class="control">
+            <label for="lighting">Street lighting</label>
+            <select id="lighting" name="lighting">
+              <option value="bright" selected>Bright &amp; consistent</option>
+              <option value="patchy">Patchy</option>
+              <option value="dim">Dim / unlit stretches</option>
+            </select>
+          </div>
+          <div class="control">
+            <label for="traffic">Foot traffic</label>
+            <select id="traffic" name="traffic">
+              <option value="busy">Busy &amp; lively</option>
+              <option value="moderate" selected>Moderate</option>
+              <option value="quiet">Quiet / empty</option>
+            </select>
+          </div>
+          <div class="control">
+            <label for="routeType">Route type</label>
+            <select id="routeType" name="routeType">
+              <option value="main" selected>Main corridor</option>
+              <option value="mixed">Mixed streets</option>
+              <option value="shortcut">Shortcut / alley</option>
+            </select>
+          </div>
+          <div class="control control-range">
+            <label for="familiarity">Area familiarity <span id="familiarityOut" aria-hidden="true">Familiar</span></label>
+            <input type="range" id="familiarity" name="familiarity" min="0" max="100" value="65" aria-describedby="familiarityOut">
+          </div>
+          <button type="button" class="btn btn-primary demo-btn" id="demoRun">Compute Safety Score</button>
+          <p class="demo-note">Illustrative model — scores update live as you change the scene.</p>
+        </form>
+
+        <div class="demo-result" aria-live="polite">
+          <div class="gauge-wrap">
+            <svg class="gauge" viewBox="0 0 200 120" role="img" aria-labelledby="gaugeTitle">
+              <title id="gaugeTitle">Safety Score gauge</title>
+              <path class="gauge-track" d="M20 105 A 82 82 0 0 1 180 105"/>
+              <path class="gauge-value" id="gaugeValue" d="M20 105 A 82 82 0 0 1 180 105"/>
+            </svg>
+            <div class="gauge-readout">
+              <span class="gauge-num" id="gaugeNum">87</span>
+              <span class="gauge-band" id="gaugeBand">Low risk</span>
+            </div>
+          </div>
+          <div class="signal-bars" id="signalBars" aria-label="Signal breakdown"></div>
+          <div class="recommendation">
+            <h3>Guardian Route™ recommendation</h3>
+            <p id="recommendationText">Evening on a bright main corridor with moderate foot traffic — this route keeps you in lit, populated streets. SafeCheck can share your ETA with your circle.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PARTNERS ============ -->
+  <section class="section section-alt" id="partners" aria-labelledby="partners-heading">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Partnership-Ready</p>
+        <h2 id="partners-heading">Built to plug into <span class="grad-text">the platforms people trust</span></h2>
+        <p>SentinelPath is architected API-first, so safety intelligence can live inside the products and communities that already serve travelers — from healthcare and community-data organizations to cloud and AI platform partners.</p>
+      </div>
+      <div class="partners-grid">
+        <article class="partner-card reveal">
+          <h3>Integration-Ready Architecture</h3>
+          <p>A clean Safety Score API and embeddable route components, designed for maps, campus apps, employer safety programs and care platforms.</p>
+          <ul><li>REST-first Safety Score service</li><li>Embeddable Guardian Route™ widgets</li><li>Documented, versioned endpoints</li></ul>
+        </article>
+        <article class="partner-card reveal">
+          <h3>Data Partnerships</h3>
+          <p>Lighting, foot-traffic, transit and community signals get stronger together. We welcome data collaborators who share our privacy-first standards.</p>
+          <ul><li>Aggregated, de-identified signals only</li><li>Consent-led community reporting</li><li>Transparent scoring methodology</li></ul>
+        </article>
+        <article class="partner-card reveal">
+          <h3>Pilot Programs</h3>
+          <p>Campuses, healthcare systems and employers with night-shift workforces are ideal first pilots — measurable, bounded, and human-centered.</p>
+          <ul><li>90-day scoped pilot design</li><li>Safety &amp; confidence outcome metrics</li><li>Co-designed with your community</li></ul>
+        </article>
+      </div>
+      <div class="partner-cta reveal">
+        <div>
+          <h3>Partnership inquiries welcome</h3>
+          <p>Whether you run a community platform, a cloud &amp; AI ecosystem, or a workforce that travels after dark — let's design a pilot together.</p>
+        </div>
+        <a class="btn btn-gold" href="mailto:akinerb@gmail.com?subject=SentinelPath%20Partnership%20Inquiry">Start the Conversation</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ROADMAP ============ -->
+  <section class="section" id="roadmap" aria-labelledby="roadmap-heading">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Roadmap</p>
+        <h2 id="roadmap-heading">Now, next, <span class="grad-text">later</span></h2>
+      </div>
+      <div class="roadmap-grid">
+        <article class="roadmap-card now reveal">
+          <p class="roadmap-tag">Now</p>
+          <h3>Safety Score prototype</h3>
+          <ul>
+            <li>Guardian Route™ scoring model &amp; interactive demo</li>
+            <li>Community Pulse signal design</li>
+            <li>Partner discovery &amp; pilot scoping</li>
+          </ul>
+        </article>
+        <article class="roadmap-card reveal">
+          <p class="roadmap-tag">Next</p>
+          <h3>Pilot-ready product</h3>
+          <ul>
+            <li>SafeCheck circles &amp; arrival confirmation</li>
+            <li>Safety Score API for integration partners</li>
+            <li>First campus / night-shift workforce pilot</li>
+          </ul>
+        </article>
+        <article class="roadmap-card reveal">
+          <p class="roadmap-tag">Later</p>
+          <h3>Safety intelligence platform</h3>
+          <ul>
+            <li>City-scale Community Pulse coverage</li>
+            <li>Predictive, hour-by-hour route guidance</li>
+            <li>Platform SDKs for maps &amp; mobility partners</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOUNDER ============ -->
+  <section class="section section-alt" id="about" aria-labelledby="about-heading">
+    <div class="container founder-grid">
+      <div class="founder-mark reveal" aria-hidden="true">
+        <img src="Assets/logo.png" alt="" width="180" height="180">
+      </div>
+      <div class="founder-copy reveal">
+        <p class="eyebrow">About the Founder</p>
+        <h2 id="about-heading">Built by someone who <span class="grad-text">walks the night shift</span></h2>
+        <p><strong>Renika Blaton</strong> is an AI Product Manager and licensed practical nurse / infection preventionist in long-term care. Years of leaving facilities after dark — and watching coworkers, students and patients do the same — became SentinelPath: navigation that treats personal safety as a first-class signal, not an afterthought.</p>
+        <ul class="cred-list">
+          <li>Microsoft AI Product Management Professional Certificate</li>
+          <li>Google AI Specialist</li>
+          <li>LPN &amp; Infection Preventionist, skilled nursing</li>
+        </ul>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/renikablaton84" target="_blank" rel="noopener">Connect on LinkedIn</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FINAL CTA ============ -->
+  <section class="final-cta" aria-labelledby="cta-heading">
+    <div class="container reveal">
+      <h2 id="cta-heading">Every route home should feel like <span class="grad-text">someone's watching over it.</span></h2>
+      <p>Try the demo, then talk with us about bringing SentinelPath to your community or platform.</p>
+      <div class="hero-ctas center">
+        <a class="btn btn-primary" href="#demo">Try the Live Demo</a>
+        <a class="btn btn-gold" href="mailto:akinerb@gmail.com?subject=SentinelPath%20Partnership%20Inquiry">Partner With Us</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a class="brand" href="#top" aria-label="SentinelPath home">
+        <span class="brand-mark"><img src="Assets/logo.png" alt="" width="36" height="36"></span>
+        <span class="brand-name">Sentinel<span>Path</span></span>
+      </a>
+      <p>Navigate smarter. Travel safer.</p>
+    </div>
+    <nav class="footer-links" aria-label="Footer">
+      <a href="#features">Features</a>
+      <a href="#how-it-works">How It Works</a>
+      <a href="#demo">Live Demo</a>
+      <a href="#partners">Partners</a>
+      <a href="#roadmap">Roadmap</a>
+    </nav>
+    <div class="footer-contact">
+      <p>Partnership inquiries</p>
+      <a href="mailto:akinerb@gmail.com">akinerb@gmail.com</a>
+      <a href="https://www.linkedin.com/in/renikablaton84" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+  <div class="container footer-fine">
+    <p>© <span id="year">2026</span> SentinelPath · Renika Blaton. Guardian Route™ is a SentinelPath product name.</p>
+    <p class="fine-print">SentinelPath is an evolving product prototype. Demo scores are illustrative and do not replace personal judgment or emergency services — in an emergency, call 911.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
